@@ -1,0 +1,13 @@
+{
+  "data" : [
+    {
+      "filename" : "11g.pdf",
+      "idiom" : "universal",
+      "universal-type-identifier" : "com.adobe.pdf"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}

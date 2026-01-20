@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="16097.2" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="16087"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--Self Test ActionVC-->
+        <scene sceneID="5MP-jd-8OJ">
+            <objects>
+                <viewController storyboardIdentifier="SelfTestActionVC" id="Lq0-MO-OvB" customClass="SelfTestActionVC" customModule="ОГЭ_и_ЕГЭ" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="3cy-Dw-owD">
+                        <rect key="frame" x="0.0" y="0.0" width="414" height="896"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="5cJ-jx-oMM">
+                                <rect key="frame" x="57" y="348" width="300" height="200"/>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Правильный ответ" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Sy7-79-eU3">
+                                        <rect key="frame" x="50" y="5" width="200" height="21"/>
+                                        <constraints>
+                                            <constraint firstAttribute="width" constant="200" id="9ms-Iw-bXw"/>
+                                            <constraint firstAttribute="height" constant="21" id="p0h-o4-Lvc"/>
+                                        </constraints>
+                                        <fontDescription key="fontDescription" type="boldSystem" pointSize="17"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="center" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="GFz-pS-MTh">
+                                        <rect key="frame" x="0.0" y="30" width="300" height="128"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="128" id="oX3-sA-kyP"/>
+                                        </constraints>
+                                    </imageView>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="qN3-qz-gYA">
+                                        <rect key="frame" x="0.0" y="158" width="150" height="42"/>
+                                        <constraints>
+                                            <constraint firstAttribute="width" constant="150" id="lQL-tN-b8S"/>
+                                            <constraint firstAttribute="height" constant="42" id="wFt-D4-LhW"/>
+                                        </constraints>
+                                        <fontDescription key="fontDescription" type="boldSystem" pointSize="30"/>
+                                        <color key="tintColor" red="0.25882352939999997" green="0.6705882353" blue="0.74901960779999999" alpha="1" colorSpace="calibratedRGB"/>
+                                        <state key="normal" image="checkmark" catalog="system"/>
+                                        <connections>
+                                            <action selector="rigthAnswerPressed:" destination="Lq0-MO-OvB" eventType="touchUpInside" id="ccn-s3-OCy"/>
+                                        </connections>
+                                    </button>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="t1m-NH-fAa">
+                                        <rect key="frame" x="150" y="158" width="150" height="42"/>
+                                        <constraints>
+                                            <constraint firstAttribute="width" constant="150" id="DJn-k1-XCl"/>
+                                            <constraint firstAttribute="height" constant="42" id="f5K-yh-cYl"/>
+                                        </constraints>
+                                        <fontDescription key="fontDescription" type="boldSystem" pointSize="30"/>
+                                        <color key="tintColor" red="0.25882352939999997" green="0.6705882353" blue="0.74901960779999999" alpha="1" colorSpace="calibratedRGB"/>
+                                        <state key="normal" image="xmark" catalog="system"/>
+                                        <connections>
+                                            <action selector="XmarkButtonPressed:" destination="Lq0-MO-OvB" eventType="touchUpInside" id="Sbx-Y0-YuE"/>
+                                        </connections>
+                                    </button>
+                                </subviews>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor" cocoaTouchSystemColor="whiteColor"/>
+                                <constraints>
+                                    <constraint firstItem="Sy7-79-eU3" firstAttribute="top" secondItem="5cJ-jx-oMM" secondAttribute="top" constant="5" id="5Qd-hy-3F3"/>
+                                    <constraint firstAttribute="bottom" secondItem="t1m-NH-fAa" secondAttribute="bottom" id="5kv-jX-XtF"/>
+                                    <constraint firstItem="GFz-pS-MTh" firstAttribute="leading" secondItem="5cJ-jx-oMM" secondAttribute="leading" id="6sP-ny-aM6"/>
+                                    <constraint firstAttribute="trailing" secondItem="t1m-NH-fAa" secondAttribute="trailing" id="Bvy-9G-OZh"/>
+                                    <constraint firstItem="GFz-pS-MTh" firstAttribute="top" secondItem="5cJ-jx-oMM" secondAttribute="top" constant="30" id="J4Y-ge-aIB"/>
+                                    <constraint firstAttribute="width" constant="300" id="KUd-h8-UMd"/>
+                                    <constraint firstItem="Sy7-79-eU3" firstAttribute="centerX" secondItem="5cJ-jx-oMM" secondAttribute="centerX" id="N91-en-NLw"/>
+                                    <constraint firstItem="qN3-qz-gYA" firstAttribute="leading" secondItem="5cJ-jx-oMM" secondAttribute="leading" id="efI-kR-UEp"/>
+                                    <constraint firstAttribute="bottom" secondItem="qN3-qz-gYA" secondAttribute="bottom" id="ehB-aK-13H"/>
+                                    <constraint firstAttribute="height" constant="200" id="etd-zS-Avg"/>
+                                    <constraint firstAttribute="trailing" secondItem="GFz-pS-MTh" secondAttribute="trailing" id="k9s-7y-oqj"/>
+                                </constraints>
+                            </view>
+                        </subviews>
+                        <constraints>
+                            <constraint firstItem="5cJ-jx-oMM" firstAttribute="centerX" secondItem="3cy-Dw-owD" secondAttribute="centerX" id="9qj-Pc-pZh"/>
+                            <constraint firstItem="5cJ-jx-oMM" firstAttribute="centerY" secondItem="3cy-Dw-owD" secondAttribute="centerY" id="gfc-9X-Oui"/>
+                        </constraints>
+                        <viewLayoutGuide key="safeArea" id="CSl-FD-MAF"/>
+                    </view>
+                    <connections>
+                        <outlet property="answerBodyImageViewOutlet" destination="GFz-pS-MTh" id="ugn-Qq-RdL"/>
+                        <outlet property="dialogBoxView" destination="5cJ-jx-oMM" id="1rh-hO-r1y"/>
+                        <outlet property="gotoStoreButton" destination="qN3-qz-gYA" id="w6Z-Ee-M9m"/>
+                        <outlet property="laterButton" destination="t1m-NH-fAa" id="jOx-KK-O2z"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="P6W-My-92K" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="73.913043478260875" y="132.58928571428572"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="checkmark" catalog="system" width="128" height="114"/>
+        <image name="xmark" catalog="system" width="128" height="113"/>
+    </resources>
+</document>

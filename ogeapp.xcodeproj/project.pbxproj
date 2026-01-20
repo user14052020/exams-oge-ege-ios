@@ -1,0 +1,536 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 51;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0F117B56A326FD2211A2F761 /* Pods_ogeapp.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A39D25D903F36FE1C9856D24 /* Pods_ogeapp.framework */; };
+		5B09D9DD24EAA6E700F94D00 /* SelfTestActionVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B09D9DC24EAA6E700F94D00 /* SelfTestActionVC.swift */; };
+		5B09D9DF24EAAD4B00F94D00 /* CustomView.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 5B09D9DE24EAAD4B00F94D00 /* CustomView.storyboard */; };
+		5B10140124ED122C009C507E /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 5B10140024ED122B009C507E /* GoogleService-Info.plist */; };
+		5B1C7C7024E9057D00472758 /* WebKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 5B1C7C6F24E9057D00472758 /* WebKit.framework */; };
+		5B20AC9924D1BAEA001600E5 /* SubjectsTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B20AC9824D1BAEA001600E5 /* SubjectsTableViewCell.swift */; };
+		5B20AC9B24D1BC1A001600E5 /* SubjectsVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B20AC9A24D1BC1A001600E5 /* SubjectsVC.swift */; };
+		5B219EF724E56578005C8DA6 /* SubscriptionVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B219EF624E56578005C8DA6 /* SubscriptionVC.swift */; };
+		5B23990124E425B8002C6BD6 /* StoreKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 5B23990024E425B8002C6BD6 /* StoreKit.framework */; };
+		5B38028C24ECFC6D009C8654 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 5B38028B24ECFC6D009C8654 /* Assets.xcassets */; };
+		5B38028E24ECFDD0009C8654 /* TheoryWebViewVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B38028D24ECFDD0009C8654 /* TheoryWebViewVC.swift */; };
+		5B3D0C3424D29F17004B50E5 /* EGEBaseMenuVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B3D0C3324D29F17004B50E5 /* EGEBaseMenuVC.swift */; };
+		5B3D0C3624D2C12D004B50E5 /* TasksVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B3D0C3524D2C12D004B50E5 /* TasksVC.swift */; };
+		5B3D0C3824D2C145004B50E5 /* TasksCollectionViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B3D0C3724D2C145004B50E5 /* TasksCollectionViewCell.swift */; };
+		5B3D0C3C24D2DE97004B50E5 /* TaskDetailsVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B3D0C3B24D2DE97004B50E5 /* TaskDetailsVC.swift */; };
+		5B56178824CE77C2005C9152 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B56178724CE77C2005C9152 /* AppDelegate.swift */; };
+		5B56178A24CE77C2005C9152 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B56178924CE77C2005C9152 /* SceneDelegate.swift */; };
+		5B56178C24CE77C2005C9152 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B56178B24CE77C2005C9152 /* ViewController.swift */; };
+		5B56178F24CE77C2005C9152 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 5B56178D24CE77C2005C9152 /* Main.storyboard */; };
+		5B56179424CE77C6005C9152 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 5B56179224CE77C6005C9152 /* LaunchScreen.storyboard */; };
+		5B56179C24CE7F24005C9152 /* DataStoreManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B56179B24CE7F24005C9152 /* DataStoreManager.swift */; };
+		5B56179E24CE7F92005C9152 /* ReminderInterval.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B56179D24CE7F92005C9152 /* ReminderInterval.swift */; };
+		5B5617A024CE8817005C9152 /* SplashVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B56179F24CE8817005C9152 /* SplashVC.swift */; };
+		5B5919DA24ED22BD00D4F567 /* PushNotificationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B5919D924ED22BD00D4F567 /* PushNotificationManager.swift */; };
+		5BA0319D24E84C4E0026AB00 /* VideoVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BA0319C24E84C4E0026AB00 /* VideoVC.swift */; };
+		5BAF005624ECCDED000C82DB /* TheoryVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BAF005524ECCDED000C82DB /* TheoryVC.swift */; };
+		5BAF005824ECD240000C82DB /* TheoryTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BAF005724ECD240000C82DB /* TheoryTableViewCell.swift */; };
+		5BEDA78C24D1424300D1BEDF /* LoadingVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BEDA78B24D1424300D1BEDF /* LoadingVC.swift */; };
+		5BEDA78E24D17CED00D1BEDF /* OGEMenuVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BEDA78D24D17CED00D1BEDF /* OGEMenuVC.swift */; };
+		5BFCA7CF24E273AB0026D90A /* StatisticsVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BFCA7CE24E273AB0026D90A /* StatisticsVC.swift */; };
+		5BFCA7D124E2747A0026D90A /* StatisticsTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BFCA7D024E2747A0026D90A /* StatisticsTableViewCell.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		5B09D9DC24EAA6E700F94D00 /* SelfTestActionVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SelfTestActionVC.swift; sourceTree = "<group>"; };
+		5B09D9DE24EAAD4B00F94D00 /* CustomView.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = CustomView.storyboard; sourceTree = "<group>"; };
+		5B10140024ED122B009C507E /* GoogleService-Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		5B1C7C6F24E9057D00472758 /* WebKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WebKit.framework; path = System/Library/Frameworks/WebKit.framework; sourceTree = SDKROOT; };
+		5B20AC9824D1BAEA001600E5 /* SubjectsTableViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubjectsTableViewCell.swift; sourceTree = "<group>"; };
+		5B20AC9A24D1BC1A001600E5 /* SubjectsVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubjectsVC.swift; sourceTree = "<group>"; };
+		5B219EF624E56578005C8DA6 /* SubscriptionVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubscriptionVC.swift; sourceTree = "<group>"; };
+		5B2398FF24E425B0002C6BD6 /* ogeapp.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ogeapp.entitlements; sourceTree = "<group>"; };
+		5B23990024E425B8002C6BD6 /* StoreKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = StoreKit.framework; path = System/Library/Frameworks/StoreKit.framework; sourceTree = SDKROOT; };
+		5B38028B24ECFC6D009C8654 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		5B38028D24ECFDD0009C8654 /* TheoryWebViewVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TheoryWebViewVC.swift; sourceTree = "<group>"; };
+		5B3D0C3324D29F17004B50E5 /* EGEBaseMenuVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EGEBaseMenuVC.swift; sourceTree = "<group>"; };
+		5B3D0C3524D2C12D004B50E5 /* TasksVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TasksVC.swift; sourceTree = "<group>"; };
+		5B3D0C3724D2C145004B50E5 /* TasksCollectionViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TasksCollectionViewCell.swift; sourceTree = "<group>"; };
+		5B3D0C3B24D2DE97004B50E5 /* TaskDetailsVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskDetailsVC.swift; sourceTree = "<group>"; };
+		5B56178424CE77C2005C9152 /* ОГЭ и ЕГЭ.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "ОГЭ и ЕГЭ.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		5B56178724CE77C2005C9152 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		5B56178924CE77C2005C9152 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		5B56178B24CE77C2005C9152 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		5B56179524CE77C6005C9152 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		5B56179B24CE7F24005C9152 /* DataStoreManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataStoreManager.swift; sourceTree = "<group>"; };
+		5B56179D24CE7F92005C9152 /* ReminderInterval.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReminderInterval.swift; sourceTree = "<group>"; };
+		5B56179F24CE8817005C9152 /* SplashVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplashVC.swift; sourceTree = "<group>"; };
+		5B5919D924ED22BD00D4F567 /* PushNotificationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PushNotificationManager.swift; sourceTree = "<group>"; };
+		5BA0319C24E84C4E0026AB00 /* VideoVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VideoVC.swift; sourceTree = "<group>"; };
+		5BA94F4624F7622200E747E6 /* ru */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = ru; path = ru.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		5BA94F4724F7622200E747E6 /* ru */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = ru; path = ru.lproj/Main.storyboard; sourceTree = "<group>"; };
+		5BAF005524ECCDED000C82DB /* TheoryVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TheoryVC.swift; sourceTree = "<group>"; };
+		5BAF005724ECD240000C82DB /* TheoryTableViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TheoryTableViewCell.swift; sourceTree = "<group>"; };
+		5BEDA78B24D1424300D1BEDF /* LoadingVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoadingVC.swift; sourceTree = "<group>"; };
+		5BEDA78D24D17CED00D1BEDF /* OGEMenuVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OGEMenuVC.swift; sourceTree = "<group>"; };
+		5BFCA7CE24E273AB0026D90A /* StatisticsVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatisticsVC.swift; sourceTree = "<group>"; };
+		5BFCA7D024E2747A0026D90A /* StatisticsTableViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatisticsTableViewCell.swift; sourceTree = "<group>"; };
+		995CFE49DE870E1EB0BFF053 /* Pods-ogeapp.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ogeapp.release.xcconfig"; path = "Target Support Files/Pods-ogeapp/Pods-ogeapp.release.xcconfig"; sourceTree = "<group>"; };
+		A39D25D903F36FE1C9856D24 /* Pods_ogeapp.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_ogeapp.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		B855D3F869F57E48FC00959B /* Pods-ogeapp.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ogeapp.debug.xcconfig"; path = "Target Support Files/Pods-ogeapp/Pods-ogeapp.debug.xcconfig"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		5B56178124CE77C2005C9152 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5B1C7C7024E9057D00472758 /* WebKit.framework in Frameworks */,
+				0F117B56A326FD2211A2F761 /* Pods_ogeapp.framework in Frameworks */,
+				5B23990124E425B8002C6BD6 /* StoreKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		34393D253A848521613FAB66 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				5B1C7C6F24E9057D00472758 /* WebKit.framework */,
+				5B23990024E425B8002C6BD6 /* StoreKit.framework */,
+				A39D25D903F36FE1C9856D24 /* Pods_ogeapp.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		5B56177B24CE77C2005C9152 = {
+			isa = PBXGroup;
+			children = (
+				5B56178624CE77C2005C9152 /* ogeapp */,
+				5B56178524CE77C2005C9152 /* Products */,
+				8D740DAFEE335AE375EB607A /* Pods */,
+				34393D253A848521613FAB66 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		5B56178524CE77C2005C9152 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				5B56178424CE77C2005C9152 /* ОГЭ и ЕГЭ.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		5B56178624CE77C2005C9152 /* ogeapp */ = {
+			isa = PBXGroup;
+			children = (
+				5B2398FF24E425B0002C6BD6 /* ogeapp.entitlements */,
+				5B56178724CE77C2005C9152 /* AppDelegate.swift */,
+				5B09D9DC24EAA6E700F94D00 /* SelfTestActionVC.swift */,
+				5BFCA7CE24E273AB0026D90A /* StatisticsVC.swift */,
+				5BFCA7D024E2747A0026D90A /* StatisticsTableViewCell.swift */,
+				5BAF005524ECCDED000C82DB /* TheoryVC.swift */,
+				5B5919D924ED22BD00D4F567 /* PushNotificationManager.swift */,
+				5BA0319C24E84C4E0026AB00 /* VideoVC.swift */,
+				5B56178924CE77C2005C9152 /* SceneDelegate.swift */,
+				5B56178B24CE77C2005C9152 /* ViewController.swift */,
+				5B38028D24ECFDD0009C8654 /* TheoryWebViewVC.swift */,
+				5BAF005724ECD240000C82DB /* TheoryTableViewCell.swift */,
+				5BEDA78B24D1424300D1BEDF /* LoadingVC.swift */,
+				5B219EF624E56578005C8DA6 /* SubscriptionVC.swift */,
+				5B3D0C3524D2C12D004B50E5 /* TasksVC.swift */,
+				5B3D0C3B24D2DE97004B50E5 /* TaskDetailsVC.swift */,
+				5B20AC9824D1BAEA001600E5 /* SubjectsTableViewCell.swift */,
+				5B3D0C3724D2C145004B50E5 /* TasksCollectionViewCell.swift */,
+				5B20AC9A24D1BC1A001600E5 /* SubjectsVC.swift */,
+				5B10140024ED122B009C507E /* GoogleService-Info.plist */,
+				5BEDA78D24D17CED00D1BEDF /* OGEMenuVC.swift */,
+				5B3D0C3324D29F17004B50E5 /* EGEBaseMenuVC.swift */,
+				5B56179B24CE7F24005C9152 /* DataStoreManager.swift */,
+				5B56179F24CE8817005C9152 /* SplashVC.swift */,
+				5B38028B24ECFC6D009C8654 /* Assets.xcassets */,
+				5B56179D24CE7F92005C9152 /* ReminderInterval.swift */,
+				5B56178D24CE77C2005C9152 /* Main.storyboard */,
+				5B09D9DE24EAAD4B00F94D00 /* CustomView.storyboard */,
+				5B56179224CE77C6005C9152 /* LaunchScreen.storyboard */,
+				5B56179524CE77C6005C9152 /* Info.plist */,
+			);
+			path = ogeapp;
+			sourceTree = "<group>";
+		};
+		8D740DAFEE335AE375EB607A /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				B855D3F869F57E48FC00959B /* Pods-ogeapp.debug.xcconfig */,
+				995CFE49DE870E1EB0BFF053 /* Pods-ogeapp.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		5B56178324CE77C2005C9152 /* ogeapp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5B56179824CE77C6005C9152 /* Build configuration list for PBXNativeTarget "ogeapp" */;
+			buildPhases = (
+				8F3DADC7B6BAEF3FCC977B4F /* [CP] Check Pods Manifest.lock */,
+				5B56178024CE77C2005C9152 /* Sources */,
+				5B56178124CE77C2005C9152 /* Frameworks */,
+				5B56178224CE77C2005C9152 /* Resources */,
+				DDFFB2D70E71BF6E79F9FC78 /* [CP] Embed Pods Frameworks */,
+				401334E2A6167E96205AB0CD /* [CP] Copy Pods Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ogeapp;
+			productName = ogeapp;
+			productReference = 5B56178424CE77C2005C9152 /* ОГЭ и ЕГЭ.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		5B56177C24CE77C2005C9152 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1160;
+				LastUpgradeCheck = 1160;
+				ORGANIZATIONNAME = "Artur Zaytsev";
+				TargetAttributes = {
+					5B56178324CE77C2005C9152 = {
+						CreatedOnToolsVersion = 11.6;
+					};
+				};
+			};
+			buildConfigurationList = 5B56177F24CE77C2005C9152 /* Build configuration list for PBXProject "ogeapp" */;
+			compatibilityVersion = "Xcode 9.3";
+			developmentRegion = ru;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				ru,
+			);
+			mainGroup = 5B56177B24CE77C2005C9152;
+			productRefGroup = 5B56178524CE77C2005C9152 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				5B56178324CE77C2005C9152 /* ogeapp */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		5B56178224CE77C2005C9152 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5B09D9DF24EAAD4B00F94D00 /* CustomView.storyboard in Resources */,
+				5B56179424CE77C6005C9152 /* LaunchScreen.storyboard in Resources */,
+				5B10140124ED122C009C507E /* GoogleService-Info.plist in Resources */,
+				5B56178F24CE77C2005C9152 /* Main.storyboard in Resources */,
+				5B38028C24ECFC6D009C8654 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		401334E2A6167E96205AB0CD /* [CP] Copy Pods Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-ogeapp/Pods-ogeapp-resources-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Copy Pods Resources";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-ogeapp/Pods-ogeapp-resources-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-ogeapp/Pods-ogeapp-resources.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		8F3DADC7B6BAEF3FCC977B4F /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-ogeapp-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		DDFFB2D70E71BF6E79F9FC78 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-ogeapp/Pods-ogeapp-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-ogeapp/Pods-ogeapp-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-ogeapp/Pods-ogeapp-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		5B56178024CE77C2005C9152 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5B5919DA24ED22BD00D4F567 /* PushNotificationManager.swift in Sources */,
+				5B56178C24CE77C2005C9152 /* ViewController.swift in Sources */,
+				5B09D9DD24EAA6E700F94D00 /* SelfTestActionVC.swift in Sources */,
+				5B3D0C3424D29F17004B50E5 /* EGEBaseMenuVC.swift in Sources */,
+				5B3D0C3824D2C145004B50E5 /* TasksCollectionViewCell.swift in Sources */,
+				5B219EF724E56578005C8DA6 /* SubscriptionVC.swift in Sources */,
+				5B20AC9B24D1BC1A001600E5 /* SubjectsVC.swift in Sources */,
+				5BFCA7D124E2747A0026D90A /* StatisticsTableViewCell.swift in Sources */,
+				5B56178824CE77C2005C9152 /* AppDelegate.swift in Sources */,
+				5B56178A24CE77C2005C9152 /* SceneDelegate.swift in Sources */,
+				5B56179C24CE7F24005C9152 /* DataStoreManager.swift in Sources */,
+				5BAF005824ECD240000C82DB /* TheoryTableViewCell.swift in Sources */,
+				5B20AC9924D1BAEA001600E5 /* SubjectsTableViewCell.swift in Sources */,
+				5B3D0C3C24D2DE97004B50E5 /* TaskDetailsVC.swift in Sources */,
+				5BFCA7CF24E273AB0026D90A /* StatisticsVC.swift in Sources */,
+				5BA0319D24E84C4E0026AB00 /* VideoVC.swift in Sources */,
+				5B56179E24CE7F92005C9152 /* ReminderInterval.swift in Sources */,
+				5BEDA78E24D17CED00D1BEDF /* OGEMenuVC.swift in Sources */,
+				5B5617A024CE8817005C9152 /* SplashVC.swift in Sources */,
+				5BEDA78C24D1424300D1BEDF /* LoadingVC.swift in Sources */,
+				5B38028E24ECFDD0009C8654 /* TheoryWebViewVC.swift in Sources */,
+				5BAF005624ECCDED000C82DB /* TheoryVC.swift in Sources */,
+				5B3D0C3624D2C12D004B50E5 /* TasksVC.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		5B56178D24CE77C2005C9152 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				5BA94F4724F7622200E747E6 /* ru */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		5B56179224CE77C6005C9152 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				5BA94F4624F7622200E747E6 /* ru */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		5B56179624CE77C6005C9152 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.6;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		5B56179724CE77C6005C9152 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.6;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		5B56179924CE77C6005C9152 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = B855D3F869F57E48FC00959B /* Pods-ogeapp.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = ogeapp/ogeapp.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 19;
+				DEVELOPMENT_TEAM = 3348S89QJ3;
+				INFOPLIST_FILE = ogeapp/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.3.2;
+				PRODUCT_BUNDLE_IDENTIFIER = com.arturzaytsev.ogeapp;
+				PRODUCT_NAME = "ОГЭ и ЕГЭ";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		5B56179A24CE77C6005C9152 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 995CFE49DE870E1EB0BFF053 /* Pods-ogeapp.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = ogeapp/ogeapp.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 19;
+				DEVELOPMENT_TEAM = 3348S89QJ3;
+				INFOPLIST_FILE = ogeapp/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.3.2;
+				PRODUCT_BUNDLE_IDENTIFIER = com.arturzaytsev.ogeapp;
+				PRODUCT_NAME = "ОГЭ и ЕГЭ";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		5B56177F24CE77C2005C9152 /* Build configuration list for PBXProject "ogeapp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5B56179624CE77C6005C9152 /* Debug */,
+				5B56179724CE77C6005C9152 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		5B56179824CE77C6005C9152 /* Build configuration list for PBXNativeTarget "ogeapp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5B56179924CE77C6005C9152 /* Debug */,
+				5B56179A24CE77C6005C9152 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 5B56177C24CE77C2005C9152 /* Project object */;
+}
